@@ -3865,6 +3865,98 @@
         "totale": 153.4394
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-11-27T09:36:58.522Z",
+      "msgId": "1a21c34d58510abd",
+      "file": "5718127143.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A. a Socio Unico",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718127143",
+        "date": "2026-11-26",
+        "order_ref": "Rif.cliente Vs.ord. 287",
+        "lines": [
+          {
+            "cod": "C3046236",
+            "descr": "NOVOSYN QUICK INC 2/0 (3) 70CM D",
+            "qty": 3,
+            "prezzo": 101.88,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "126355",
+            "scad": "2031-08-28"
+          },
+          {
+            "cod": "C3046597",
+            "descr": "NOVOSYN QUICK INC 1 (4)90CM HR",
+            "qty": 4,
+            "prezzo": 72,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "126272",
+            "scad": "2031-06-30"
+          },
+          {
+            "cod": "C3046221",
+            "descr": "NOVOSYN QUICK INC 3/0 (2) 45CM D",
+            "qty": 3,
+            "prezzo": 81.72,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "126314",
+            "scad": "2031-07-30"
+          }
+        ],
+        "totale": 1023.336
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-11-27T09:36:58.523Z",
+      "msgId": "1a21c3494d8d2fc9",
+      "file": "5718127142.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A. a Socio Unico",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718127142",
+        "date": "2026-11-26",
+        "order_ref": "Rif.cliente Vs.ord. 280",
+        "lines": [
+          {
+            "cod": "G0058716",
+            "descr": "NOVOSYN VIOLA 2/0 (3) 250CM AR",
+            "qty": 6,
+            "prezzo": 23.76,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "126384",
+            "scad": "2031-09-17"
+          },
+          {
+            "cod": "C3090042",
+            "descr": "OPTILENE 2/0 (3) 75CM HR26 CV",
+            "qty": 6,
+            "prezzo": 90,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626207",
+            "scad": "2031-05-17"
+          }
+        ],
+        "totale": 832.7231999999999
+      },
+      "src": "Gmail"
     }
   ]
 }

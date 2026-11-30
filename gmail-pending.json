@@ -4189,6 +4189,37 @@
         "totale": 1365.2898
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-11-30T13:21:34.521Z",
+      "msgId": "1a22c5173d94ed0e",
+      "file": "5718127437.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A. a Socio Unico",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718127437",
+        "date": "2026-11-27",
+        "order_ref": "Rif.cliente Vs.ord. 284",
+        "lines": [
+          {
+            "cod": "G1118765",
+            "descr": "DAFILON NERO 10/0 (0.2) 30CM",
+            "qty": 2,
+            "prezzo": 162.72,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626205",
+            "scad": "2031-05-15"
+          }
+        ],
+        "totale": 397.03679999999997
+      },
+      "src": "Gmail"
     }
   ]
 }

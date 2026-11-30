@@ -3957,6 +3957,238 @@
         "totale": 832.7231999999999
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-11-30T13:07:55.704Z",
+      "msgId": "1a22c515aa506daa",
+      "file": "5718127436.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A. a Socio Unico",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718127436",
+        "date": "2026-11-27",
+        "order_ref": "Rif.cliente Vs.ord. 282",
+        "lines": [
+          {
+            "cod": "B0068463",
+            "descr": "NOVOSYN VIOLA 2 (5) 90CM HS48",
+            "qty": 10,
+            "prezzo": 59.04,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "726231",
+            "scad": "2031-06-01"
+          }
+        ],
+        "totale": 720.288
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-11-30T13:07:55.705Z",
+      "msgId": "1a22c513e0135ee2",
+      "file": "5718127435.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A. a Socio Unico",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718127435",
+        "date": "2026-11-27",
+        "order_ref": "Rif.cliente Vs.ord. 281",
+        "lines": [
+          {
+            "cod": "C0765112",
+            "descr": "SILKAM NERO 2/0 (3) 45CM DS24",
+            "qty": 1,
+            "prezzo": 27.72,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626372",
+            "scad": "2031-09-08"
+          },
+          {
+            "cod": "C0762148",
+            "descr": "SILKAM NERO 3/0 (2) 45CM DS16",
+            "qty": 1,
+            "prezzo": 33.69,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626333",
+            "scad": "2031-08-12"
+          },
+          {
+            "cod": "C0764132",
+            "descr": "SILKAM NERO 4/0 (1,5) 75CM D$1",
+            "qty": 1,
+            "prezzo": 46.8,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626222",
+            "scad": "2031-05-26"
+          },
+          {
+            "cod": "C0762075",
+            "descr": "SILKAM NERO 5/0 (1) 45CM DS12",
+            "qty": 1,
+            "prezzo": 58.68,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626395",
+            "scad": "2031-09-25"
+          },
+          {
+            "cod": "C0762067",
+            "descr": "SILKAM NERO 6/0 (0,7) 45CM DS1",
+            "qty": 1,
+            "prezzo": 64.08,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626326",
+            "scad": "2031-08-08"
+          },
+          {
+            "cod": "C0932060",
+            "descr": "DAFILON BLU 6/0 (0.7) 45CM DS1",
+            "qty": 1,
+            "prezzo": 64.8,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626396",
+            "scad": "2031-09-26"
+          },
+          {
+            "cod": "C0935131",
+            "descr": "DAFILON BLU 4/0 (1.5) 75CM D$1",
+            "qty": 1,
+            "prezzo": 42.84,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626403",
+            "scad": "2031-09-30"
+          },
+          {
+            "cod": "C2023405",
+            "descr": "MONOSYN UNDYED 3/0 (2) 70CM DS",
+            "qty": 1,
+            "prezzo": 72,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "36368X",
+            "scad": "2031-09-04"
+          },
+          {
+            "cod": "C0023250",
+            "descr": "MONOSYN INCOLORE 2/0 (3) 70CM",
+            "qty": 1,
+            "prezzo": 78.84,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "126311",
+            "scad": "2031-07-27"
+          },
+          {
+            "cod": "C2023424",
+            "descr": "MONOSYN INC 4/0 (1,5)70CM DS16",
+            "qty": 1,
+            "prezzo": 79.2,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "1645M2",
+            "scad": "2031-11-04"
+          },
+          {
+            "cod": "C2023413",
+            "descr": "MONOSYN UNDYED 5/0 (1) 70CM DS",
+            "qty": 1,
+            "prezzo": 97.2,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "1636AJ",
+            "scad": "2031-09-02"
+          },
+          {
+            "cod": "C0069213",
+            "descr": "NOVOSYN INCOLORE 4/0(1,5) 45CM",
+            "qty": 1,
+            "prezzo": 50.76,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "726221",
+            "scad": "2031-05-25"
+          },
+          {
+            "cod": "C0069220N1",
+            "descr": "NOVOSYN INCOLORE 4/0(1,5) 45CM",
+            "qty": 1,
+            "prezzo": 53.28,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3638F8",
+            "scad": "2031-09-19"
+          },
+          {
+            "cod": "C0069214",
+            "descr": "NOVOSYN INCOLORE 3/0 (2) 45CM",
+            "qty": 1,
+            "prezzo": 47.52,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "726191",
+            "scad": "2031-05-04"
+          },
+          {
+            "cod": "C0069221N1",
+            "descr": "NOVOSYN INCOLORE 3/0 (2) 45CM",
+            "qty": 1,
+            "prezzo": 53.28,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3639H5",
+            "scad": "2031-09-25"
+          },
+          {
+            "cod": "C0069207",
+            "descr": "NOVOSYN INCOLORE 5/0 (1) 45CM",
+            "qty": 1,
+            "prezzo": 72,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "725336",
+            "scad": "2030-08-16"
+          },
+          {
+            "cod": "C3046221",
+            "descr": "NOVOSYN QUICK INC 3/0 (2) 45CM D",
+            "qty": 1,
+            "prezzo": 81.72,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "126314",
+            "scad": "2031-07-30"
+          },
+          {
+            "cod": "C3046213",
+            "descr": "NOVOSYN QUICK INC 4/0 (1,5)70CM",
+            "qty": 1,
+            "prezzo": 94.68,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "126352",
+            "scad": "2031-08-25"
+          }
+        ],
+        "totale": 1365.2898
+      },
+      "src": "Gmail"
     }
   ]
 }

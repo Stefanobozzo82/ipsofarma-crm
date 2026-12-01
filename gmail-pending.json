@@ -4220,6 +4220,78 @@
         "totale": 397.03679999999997
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-01T12:21:41.173Z",
+      "msgId": "1a2314193c9830fb",
+      "file": "5718127818.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A. a Socio Unico",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718127818",
+        "date": "2026-11-30",
+        "order_ref": "Rif.cliente Vs.ord. 286",
+        "lines": [
+          {
+            "cod": "G0068711",
+            "descr": "NOVOSYN VIO7/0(0,5)45CM 2XDLM6",
+            "qty": 9,
+            "prezzo": 120,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "126384",
+            "scad": "2031-09-17"
+          },
+          {
+            "cod": "G0068711",
+            "descr": "NOVOSYN VIO7/0(0,5)45CM 2XDLM6",
+            "qty": 1,
+            "prezzo": 125.88,
+            "sconto": "100",
+            "iva": 22,
+            "lotto": "126384",
+            "scad": "2031-09-17"
+          }
+        ],
+        "totale": 1471.1735999999999
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-01T12:21:41.174Z",
+      "msgId": "1a2314178de60ce4",
+      "file": "5718127817.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A. a Socio Unico",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718127817",
+        "date": "2026-11-30",
+        "order_ref": "Rif.cliente Vs.ord. 281",
+        "lines": [
+          {
+            "cod": "C0934070",
+            "descr": "DAFILON BLU 5/0 (1) 75CM DS12",
+            "qty": 36,
+            "prezzo": 1.9,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626446",
+            "scad": "2031-10-31"
+          }
+        ],
+        "totale": 83.448
+      },
+      "src": "Gmail"
     }
   ]
 }

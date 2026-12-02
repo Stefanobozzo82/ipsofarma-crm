@@ -4292,6 +4292,57 @@
         "totale": 83.448
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-02T12:06:29.094Z",
+      "msgId": "1a236742dd01938d",
+      "file": "5718128127.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718128127",
+        "date": "2026-12-01",
+        "order_ref": "289",
+        "lines": [
+          {
+            "cod": "C2022015",
+            "descr": "MONOSYN VIOLET 3/0 (2) 70CM HR",
+            "qty": 4,
+            "prezzo": 1,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3642R2",
+            "scad": "2031-10-16"
+          },
+          {
+            "cod": "C2022026",
+            "descr": "MONOSYN VIOLA 2/0 (3) 70CM HR2",
+            "qty": 4,
+            "prezzo": 1,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3625PM",
+            "scad": "2031-06-18"
+          },
+          {
+            "cod": "C2022037",
+            "descr": "MONOSYN VIOLA 0 (3,5) 70CM HR3",
+            "qty": 3,
+            "prezzo": 2,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3638E5",
+            "scad": "2031-09-18"
+          }
+        ],
+        "totale": 17.08
+      },
+      "src": "Gmail"
     }
   ]
 }

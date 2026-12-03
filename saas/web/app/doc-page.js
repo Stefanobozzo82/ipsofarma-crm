@@ -323,6 +323,9 @@
       window.SaasBulkExport.attach(area, Object.assign({}, o.export, {
         docs: o.elenco.filter(d => o.pick.has(d.id)),
         deselect: () => { o.pick.clear(); o.rerender(); },
+        // "🗑 Elimina" per i documenti spuntati: dopo l'eliminazione si
+        // svuota la selezione e si ricarica l'elenco (o.reload = renderList).
+        afterRemove: o.reload ? async () => { o.pick.clear(); await o.reload(); } : null,
       }));
     }
   }

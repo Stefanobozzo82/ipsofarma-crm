@@ -796,7 +796,7 @@
           </td>
         </tr>`).join('')}</tbody></table></div>`;
     window.SaasResize.makeColsResizable(area.querySelector('table'), 'fatture-fornitore-elenco');
-    window.SaasDocPage.bindElenco(area, { elenco, pick: PICK, rerender: renderResults, setSort, openForm,
+    window.SaasDocPage.bindElenco(area, { elenco, pick: PICK, rerender: renderResults, reload: renderList, setSort, openForm,
       export: { coll: 'fattureFornitore', partyOf: d => fornitoriById[d.fornitoreId], getCompany: () => company },
       onSpecialRow: tr => { if(tr.dataset.nc !== '1') return false; openNCInOwnPage(tr.dataset.num); return true; } });
     area.querySelectorAll('[data-toggle]').forEach(btn => btn.addEventListener('click', () => {

@@ -426,7 +426,7 @@
           </td>
         </tr>`).join('')}</tbody></table></div>`;
     window.SaasResize.makeColsResizable(area.querySelector('table'), 'note-credito-fornitore-elenco');
-    window.SaasDocPage.bindElenco(area, { elenco, pick: PICK, rerender: renderResults, setSort, openForm,
+    window.SaasDocPage.bindElenco(area, { elenco, pick: PICK, rerender: renderResults, reload: renderList, setSort, openForm,
       export: { coll: 'noteCreditoFornitore', partyOf: d => fornitoriById[d.fornitoreId], getCompany: () => company } });
     area.querySelectorAll('[data-del]').forEach(btn => btn.addEventListener('click', async () => {
       const n = elenco.find(x => x.id === btn.dataset.del);

@@ -14,6 +14,9 @@
  *    clienti): un file ZIP con un XML per fattura; quelle a cui mancano dati
  *    obbligatori vengono saltate ed elencate alla fine.
  *
+ * Accanto c'è "🗑 Elimina" (removeDocs): elimina i documenti spuntati uno
+ * per volta ed elenca quelli che il database non lascia eliminare.
+ *
  * Collegata da SaasDocPage.bindElenco() quando la pagina passa `export`:
  * { coll, partyOf(doc), getCompany(), xmlFile?(doc) -> {filename, xml} |
  * {error} }. Nell'app Android i file passano da window.AndroidDownload,
@@ -188,6 +191,38 @@
     await saveBlob(new Blob([bytes], { type: mime }), filename, mime);
   }
 
+  // "🗑 Elimina" dei documenti spuntati: uno per volta con store.removeDoc,
+  // così i blocchi del database (fattura pagata, già inviata allo SDI, DDT
+  // già fatturato, solo amministratori…) fermano solo quel documento e
+  // vengono elencati alla fine; gli altri si eliminano lo stesso.
+  async function removeDocs(o, docs, btn, status) {
+    const n = docs.length;
+    const list = docs.slice(0, 15).map(d => `• ${d.num || '(senza numero)'}${(o.partyOf(d) || {}).nome ? ' — ' + o.partyOf(d).nome : ''}`).join('\n') +
+      (n > 15 ? `\n… e altri ${n - 15}` : '');
+    if (!confirm(`Eliminare ${n === 1 ? 'questo documento' : 'questi ' + n + ' documenti'}? L'operazione non si può annullare.\n\n${list}`)) return;
+    btn.disabled = true;
+    const failed = [];
+    let ok = 0;
+    for (let i = 0; i < n; i++) {
+      status.textContent = `Elimino ${i + 1} di ${n}…`;
+      try {
+        await global.SaasStore.removeDoc(o.coll, docs[i].id);
+        ok++;
+      } catch (err) {
+        failed.push(`${docs[i].num || '(senza numero)'}: ${err.message || err}`);
+        // Senza permessi non ne passerà nessun altro: inutile insistere.
+        if (/solo un amministratore/i.test(err.message || '')) break;
+      }
+    }
+    status.textContent = '';
+    btn.disabled = false;
+    if (failed.length) {
+      alert(`${ok} eliminat${ok === 1 ? 'o' : 'i'}, ${failed.length} non eliminat${failed.length === 1 ? 'o' : 'i'}:\n\n` +
+        failed.slice(0, 20).join('\n') + (failed.length > 20 ? `\n… e altri ${failed.length - 20}` : ''));
+    }
+    try { await o.afterRemove(); } catch (err) { alert('Elenco non aggiornato: ' + (err.message || err)); }
+  }
+
   // area: il contenitore dell'elenco appena disegnato. o: { coll, partyOf,
   // getCompany, xmlFile?, docs (spuntati), deselect }.
   function attach(area, o) {
@@ -216,6 +251,15 @@
     const before = bar.querySelector('#bulk-deselect, [data-bx-deselect]');
     bar.insertBefore(menu, before);
     bar.insertBefore(status, menu);
+    if (o.afterRemove && global.SaasStore) {
+      const del = document.createElement('button');
+      del.type = 'button';
+      del.className = 'danger';
+      del.dataset.bxDelete = '';
+      del.textContent = `🗑 Elimina (${docs.length})`;
+      bar.insertBefore(del, before);
+      del.addEventListener('click', () => removeDocs(o, docs, del, status));
+    }
     const openBtn = menu.querySelector('[data-bx-open]');
     global.SaasPrint.bindDownloadMenu(openBtn, menu.querySelector('[data-bx-list]'));
     menu.querySelectorAll('[data-bx]').forEach(btn => btn.addEventListener('click', async () => {

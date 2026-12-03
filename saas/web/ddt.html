@@ -526,7 +526,7 @@
           </td>
         </tr>`).join('')}</tbody></table></div>`;
     window.SaasResize.makeColsResizable(area.querySelector('table'), 'ddt-elenco');
-    window.SaasDocPage.bindElenco(area, { elenco, pick: PICK, rerender: renderResults, setSort, openForm,
+    window.SaasDocPage.bindElenco(area, { elenco, pick: PICK, rerender: renderResults, reload: renderList, setSort, openForm,
       export: { coll: 'ddt', partyOf: d => clientiById[d.clienteId], getCompany: () => company } });
     area.querySelectorAll('[data-gen-ft]').forEach(btn => btn.addEventListener('click', () => {
       localStorage.setItem('saas_gen_ft_from_ddt', btn.dataset.genFt);

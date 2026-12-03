@@ -653,7 +653,7 @@
           </td>
         </tr>`).join('')}</tbody></table></div>`;
     window.SaasResize.makeColsResizable(area.querySelector('table'), 'ordini-fornitore-elenco');
-    window.SaasDocPage.bindElenco(area, { elenco: ordini, pick: PICK, rerender: renderResults, setSort, openForm,
+    window.SaasDocPage.bindElenco(area, { elenco: ordini, pick: PICK, rerender: renderResults, reload: renderList, setSort, openForm,
       export: { coll: 'ordiniFornitore', partyOf: d => fornitoriById[d.fornitoreId], getCompany: () => company } });
     area.querySelectorAll('[data-email]').forEach(btn => btn.addEventListener('click', () => {
       openEmailForm(ordini.find(x => x.id === btn.dataset.email));

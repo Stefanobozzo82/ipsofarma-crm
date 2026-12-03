@@ -460,6 +460,8 @@ a.stat:hover{ border-color:var(--border2); background:var(--surface2); }
 .bulkbar button.primary{ background:var(--accent); border-color:var(--accent); color:var(--on-accent); }
 .bulkbar button:hover{ background:var(--surface2); }
 .bulkbar button.primary:hover{ background:var(--accent-d); }
+.bulkbar button.danger{ color:var(--red); border-color:var(--red-border); }
+.bulkbar button.danger:hover{ background:var(--red-s); border-color:var(--red); }
 
 button.primary{ padding:8px 16px; border:1px solid var(--accent); border-radius:7px; background:var(--accent); color:var(--on-accent); font-size:13.5px; font-weight:600; cursor:pointer; font-family:inherit; transition:background .14s ease, opacity .14s ease, transform .14s ease; }
 button.primary:hover{ background:var(--accent-d); }

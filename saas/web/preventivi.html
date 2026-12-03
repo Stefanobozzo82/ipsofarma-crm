@@ -428,7 +428,7 @@
           </td>
         </tr>`).join('')}</tbody></table></div>`;
     window.SaasResize.makeColsResizable(area.querySelector('table'), 'preventivi-elenco');
-    window.SaasDocPage.bindElenco(area, { elenco, pick: PICK, rerender: renderResults, setSort, openForm,
+    window.SaasDocPage.bindElenco(area, { elenco, pick: PICK, rerender: renderResults, reload: renderList, setSort, openForm,
       export: { coll: 'preventivi', partyOf: d => clientiById[d.clienteId], getCompany: () => company } });
     area.querySelectorAll('[data-trasforma]').forEach(btn => btn.addEventListener('click', () => {
       trasformaInOrdine(elenco.find(x => x.id === btn.dataset.trasforma));

@@ -4343,6 +4343,88 @@
         "totale": 17.08
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-03T12:51:24.281Z",
+      "msgId": "1a23bbf6da708cb4",
+      "file": "5718128336.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718128336",
+        "date": "2026-12-02",
+        "order_ref": "288",
+        "lines": [
+          {
+            "cod": "4502120-13",
+            "descr": "PENCAN 25GX4 3/4\" (0,5X120MM)",
+            "qty": 1,
+            "prezzo": 85,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "26G14H8B11",
+            "scad": "2031-07-01"
+          },
+          {
+            "cod": "4502116-13",
+            "descr": "PENCAN 25GX4\" (0.5X103MM) W.IN",
+            "qty": 2,
+            "prezzo": 85,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "26G13H8B02",
+            "scad": "2031-07-01"
+          }
+        ],
+        "totale": 311.1
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-03T12:51:24.281Z",
+      "msgId": "1a23bbade54370de",
+      "file": "5718128337.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718128337",
+        "date": "2026-12-02",
+        "order_ref": "291",
+        "lines": [
+          {
+            "cod": "C0762482",
+            "descr": "",
+            "qty": 6,
+            "prezzo": 0.81,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626316",
+            "scad": "2031-08-01"
+          },
+          {
+            "cod": "G0058716",
+            "descr": "",
+            "qty": 6,
+            "prezzo": 1.98,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "126392",
+            "scad": "2031-09-22"
+          }
+        ],
+        "totale": 20.4228
+      },
+      "src": "Gmail"
     }
   ]
 }

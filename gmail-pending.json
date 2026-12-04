@@ -4425,6 +4425,47 @@
         "totale": 20.4228
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-04T13:21:28.306Z",
+      "msgId": "1a240f3b9b733b4b",
+      "file": "5718128572.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718128572",
+        "date": "2026-12-03",
+        "order_ref": "297",
+        "lines": [
+          {
+            "cod": "PL770SU",
+            "descr": "CAIMAN MARYLAND NON ARTICOLATO",
+            "qty": 6,
+            "prezzo": 280,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "53109153",
+            "scad": "2028-10-18"
+          },
+          {
+            "cod": "PL730SU",
+            "descr": "CAIMAN STRUM.MONOUSO ARTICOL.D",
+            "qty": 3,
+            "prezzo": 280,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "B1445",
+            "scad": "2028-07-27"
+          }
+        ],
+        "totale": 3074.3999999999996
+      },
+      "src": "Gmail"
     }
   ]
 }

@@ -4466,6 +4466,47 @@
         "totale": 3074.3999999999996
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-09T10:06:23.328Z",
+      "msgId": "1a25a20d90d2156a",
+      "file": "5718129235.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718129235",
+        "date": "2026-12-09",
+        "order_ref": "294",
+        "lines": [
+          {
+            "cod": "C0068090N1",
+            "descr": "NOVOSYN VIOLA 2/0 (3) 70CM HR2",
+            "qty": 2,
+            "prezzo": 1,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3625S2",
+            "scad": "2031-06-20"
+          },
+          {
+            "cod": "C0068030N1",
+            "descr": "NOVOSYN VIOLA 3/0 (2) 70CM HR2",
+            "qty": 3,
+            "prezzo": 1,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3639HK",
+            "scad": "2031-09-26"
+          }
+        ],
+        "totale": 6.1
+      },
+      "src": "Gmail"
     }
   ]
 }

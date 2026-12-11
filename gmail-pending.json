@@ -4507,6 +4507,179 @@
         "totale": 6.1
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-11T09:21:35.253Z",
+      "msgId": "1a264331073062e2",
+      "file": "5718129675.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718129675",
+        "date": "2026-12-10",
+        "order_ref": "292",
+        "lines": [
+          {
+            "cod": "2080508",
+            "descr": "CELLISTYPT® 5 CM X 7 CM",
+            "qty": 2,
+            "prezzo": 6,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "053.2-26",
+            "scad": "2028-01-28"
+          }
+        ],
+        "totale": 14.64
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-11T09:21:35.254Z",
+      "msgId": "1a26432f00c53651",
+      "file": "5718129674.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718129674",
+        "date": "2026-12-10",
+        "order_ref": "292",
+        "lines": [
+          {
+            "cod": "B0068463",
+            "descr": "NOVOSYN VIOLA 2 (5) 90CM HS48",
+            "qty": 10,
+            "prezzo": 2.46,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "726243",
+            "scad": "2031-06-10"
+          },
+          {
+            "cod": "C0068583N1",
+            "descr": "NOVOSYN VIOLA 1 (4) 90CM HS37S",
+            "qty": 3,
+            "prezzo": 2.48,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "36368N",
+            "scad": "2031-09-04"
+          },
+          {
+            "cod": "C0069433",
+            "descr": "NOVOSYN INCOLORE 1 (4) 70CM HS",
+            "qty": 4,
+            "prezzo": 1.77,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "723363",
+            "scad": "2028-09-06"
+          },
+          {
+            "cod": "C3046224",
+            "descr": "NOVOSYN QUICK INC 3/0(2)90CM D",
+            "qty": 3,
+            "prezzo": 1.71,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "126235",
+            "scad": "2031-06-05"
+          },
+          {
+            "cod": "B0026223",
+            "descr": "PREMICRON VERDE 5 (7)75CM 2XDS",
+            "qty": 2,
+            "prezzo": 3.5025,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626241",
+            "scad": "2031-06-08"
+          }
+        ],
+        "totale": 62.531099999999995
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-11T09:21:35.254Z",
+      "msgId": "1a26432d3058359c",
+      "file": "5718129673.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718129673",
+        "date": "2026-12-10",
+        "order_ref": "292",
+        "lines": [
+          {
+            "cod": "FK902R",
+            "descr": "KERRISON SMONT.130°ALTO 180MM",
+            "qty": 2,
+            "prezzo": 447,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "FK913R",
+            "descr": "KERRISON SMONT.130°ALTO 200MM",
+            "qty": 2,
+            "prezzo": 490,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "FK903R",
+            "descr": "KERRISON SMONT.130°ALTO 180MM",
+            "qty": 2,
+            "prezzo": 447,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "GN133",
+            "descr": "CAVO BIPOLARE 28,6MM",
+            "qty": 3,
+            "prezzo": 167,
+            "sconto": "50+15",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "BC592R",
+            "descr": "FORBICI MAYO-LEXER P.DISSEZ.CR",
+            "qty": 6,
+            "prezzo": 78,
+            "sconto": "55+15",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          }
+        ],
+        "totale": 4559.14
+      },
+      "src": "Gmail"
     }
   ]
 }

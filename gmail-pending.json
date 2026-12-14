@@ -4680,6 +4680,130 @@
         "totale": 4559.14
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-14T10:06:30.750Z",
+      "msgId": "1a273ea70b992c62",
+      "file": "5718129949.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718129949",
+        "date": "2026-12-11",
+        "order_ref": "298",
+        "lines": [
+          {
+            "cod": "C0762482",
+            "descr": "SILKAM NERO 0 (3,5) 75CM DS30",
+            "qty": 3,
+            "prezzo": 0.81,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626316",
+            "scad": "2031-08-01"
+          }
+        ],
+        "totale": 2.9646000000000003
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-14T10:06:30.751Z",
+      "msgId": "1a273ea592996e76",
+      "file": "5718129948.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718129948",
+        "date": "2026-12-11",
+        "order_ref": "299",
+        "lines": [
+          {
+            "cod": "B0068640",
+            "descr": "NOVOSYN VIOLA 2 (5) 90CM HR65",
+            "qty": 6,
+            "prezzo": 3,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "726224",
+            "scad": "2031-05-28"
+          }
+        ],
+        "totale": 21.96
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-14T10:06:30.751Z",
+      "msgId": "1a273ea43865e267",
+      "file": "5718129947.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718129947",
+        "date": "2026-12-11",
+        "order_ref": "300",
+        "lines": [
+          {
+            "cod": "PL579T",
+            "descr": "CHALLENGER TI-P CLIP LIGAT.ML",
+            "qty": 2,
+            "prezzo": 24.75167,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "53111916",
+            "scad": "2031-11-01"
+          }
+        ],
+        "totale": 60.3940748
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-14T10:06:30.751Z",
+      "msgId": "1a273ea27821acc2",
+      "file": "5718129946.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718129946",
+        "date": "2026-12-11",
+        "order_ref": "304",
+        "lines": [
+          {
+            "cod": "C0068597",
+            "descr": "NOVOSYN VIOLA 1 (4) 90CM HR37S",
+            "qty": 6,
+            "prezzo": 2,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3642RD",
+            "scad": "2031-10-16"
+          }
+        ],
+        "totale": 14.64
+      },
+      "src": "Gmail"
     }
   ]
 }

@@ -4804,6 +4804,220 @@
         "totale": 14.64
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-15T10:21:35.850Z",
+      "msgId": "1a279078a32e8280",
+      "file": "5718130303.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718130303",
+        "date": "2026-12-14",
+        "order_ref": "292",
+        "lines": [
+          {
+            "cod": "FF803R",
+            "descr": "RONGEUR CUSHING RETTA 180MM BE",
+            "qty": 2,
+            "prezzo": 191.82,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          }
+        ],
+        "totale": 468.0408
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-15T10:21:35.851Z",
+      "msgId": "1a279075aaad47bd",
+      "file": "5718130302.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718130302",
+        "date": "2026-12-14",
+        "order_ref": "292",
+        "lines": [
+          {
+            "cod": "FF832R",
+            "descr": "RONGEUR CASPAR 2MM GAMBO 155MM",
+            "qty": 2,
+            "prezzo": 210,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "FF532R",
+            "descr": "RONGEUR CASPAR 2MM STELO 160MM",
+            "qty": 2,
+            "prezzo": 274,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "BM247R",
+            "descr": "PORTAGHI HEGAR MORSO SCANALATO",
+            "qty": 4,
+            "prezzo": 25,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "BM249R",
+            "descr": "PORTAGHI HEGAR MORSO SCANALATO",
+            "qty": 4,
+            "prezzo": 27,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "BC259W",
+            "descr": "DUROTIP FORBICI TAGLIO ONDUL.C",
+            "qty": 6,
+            "prezzo": 71,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "BB084R",
+            "descr": "MANICO P.BISTURI NO.4 135MM",
+            "qty": 5,
+            "prezzo": 3,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "BB073R",
+            "descr": "MANICO P.BISTURI NO.3 125MM",
+            "qty": 5,
+            "prezzo": 3,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "GK920R",
+            "descr": "PINZA BIPOLARE 165MM MORSO 2,0",
+            "qty": 2,
+            "prezzo": 239,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          }
+        ],
+        "totale": 2574.2
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-15T10:21:35.851Z",
+      "msgId": "1a27907427e3ce2a",
+      "file": "5718130301.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718130301",
+        "date": "2026-12-14",
+        "order_ref": "299",
+        "lines": [
+          {
+            "cod": "4502043-13",
+            "descr": "PENCAN 25GX3 1/2\" (0.5X88MM) W",
+            "qty": 12,
+            "prezzo": 3,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "26H03H8B11",
+            "scad": "2031-08-01"
+          }
+        ],
+        "totale": 43.92
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-15T10:21:35.851Z",
+      "msgId": "1a279072dd7e0f67",
+      "file": "5718130300.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718130300",
+        "date": "2026-12-14",
+        "order_ref": "292",
+        "lines": [
+          {
+            "cod": "FF783R",
+            "descr": "LAMIN.KERRISON 130°SOTTO 180MM",
+            "qty": 2,
+            "prezzo": 316.84,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "FF562R",
+            "descr": "RONGEUR CASPAR 2MM 185MM RETTO",
+            "qty": 2,
+            "prezzo": 280.62,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "GK980R",
+            "descr": "PINZA BIPOL.ISOL.220MM MORSO 2",
+            "qty": 2,
+            "prezzo": 255.73,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          }
+        ],
+        "totale": 2081.7835999999998
+      },
+      "src": "Gmail"
     }
   ]
 }

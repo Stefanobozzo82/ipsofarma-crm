@@ -5018,6 +5018,188 @@
         "totale": 2081.7835999999998
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-16T10:36:33.024Z",
+      "msgId": "1a27e3b8ad07ba9d",
+      "file": "5718130581.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718130581",
+        "date": "2026-12-15",
+        "order_ref": "305",
+        "lines": [
+          {
+            "cod": "PO191R",
+            "descr": "PINZA DA PRESA FINE FINESTR.D:",
+            "qty": 1,
+            "prezzo": 480,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "PO206R",
+            "descr": "PINZA PRESA D:5/310MM",
+            "qty": 1,
+            "prezzo": 480,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "PL808R",
+            "descr": "DS-SINGLE FIRE PINZA APPL.LAP.",
+            "qty": 1,
+            "prezzo": 684,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "FC194R",
+            "descr": "DS-SINGLE FIRE PINZA APPLIC.M",
+            "qty": 1,
+            "prezzo": 190,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "FC197R",
+            "descr": "DS-SINGLE FIRE PINZA APPLIC.M",
+            "qty": 1,
+            "prezzo": 190,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "FC217R",
+            "descr": "DS-SINGLE FIRE PINZA APPLIC.L",
+            "qty": 1,
+            "prezzo": 202,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          },
+          {
+            "cod": "PL459SU",
+            "descr": "DS-SINGLE FIRE CLIP PER LEGAT.",
+            "qty": 1,
+            "prezzo": 19,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "53112677",
+            "scad": "2031-11-09"
+          },
+          {
+            "cod": "PL468SU",
+            "descr": "DS-SINGLE FIRE CLIP PER LEGAT.",
+            "qty": 1,
+            "prezzo": 25,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "53107575",
+            "scad": "2031-10-27"
+          }
+        ],
+        "totale": 2769.4
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-16T10:36:33.025Z",
+      "msgId": "1a27e3b6f2bd5053",
+      "file": "5718130580.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718130580",
+        "date": "2026-12-15",
+        "order_ref": "303",
+        "lines": [
+          {
+            "cod": "C0762490",
+            "descr": "SILKAM NERO 1 (4) 75CM DS30",
+            "qty": 2,
+            "prezzo": 36.12,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626274",
+            "scad": "2031-07-02"
+          },
+          {
+            "cod": "C3090047",
+            "descr": "OPTILENE 2/0 (3) 75CM HR30",
+            "qty": 2,
+            "prezzo": 58.35,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626233",
+            "scad": "2031-06-03"
+          },
+          {
+            "cod": "C0932060",
+            "descr": "DAFILON BLU 6/0 (0.7) 45CM DS1",
+            "qty": 1,
+            "prezzo": 51.51,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626414",
+            "scad": "2031-10-08"
+          },
+          {
+            "cod": "C0026038",
+            "descr": "PREMICRON VERDE 1 (4) 75CM HR3",
+            "qty": 1,
+            "prezzo": 36.72,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626394",
+            "scad": "2031-09-24"
+          },
+          {
+            "cod": "C0068030N1",
+            "descr": "NOVOSYN VIOLA 3/0 (2) 70CM HR2",
+            "qty": 2,
+            "prezzo": 54.16,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3641NN",
+            "scad": "2031-10-10"
+          },
+          {
+            "cod": "C0068956N1",
+            "descr": "NOVOSYN VIOLA 0 (3,5) 90CM HR3",
+            "qty": 3,
+            "prezzo": 60.48,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3641NT",
+            "scad": "2031-10-10"
+          }
+        ],
+        "totale": 691.6546
+      },
+      "src": "Gmail"
     }
   ]
 }

@@ -5200,6 +5200,128 @@
         "totale": 691.6546
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-17T09:56:49.581Z",
+      "msgId": "1a2833fdecc1ffbe",
+      "file": "5718130888.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718130888",
+        "date": "2026-12-16",
+        "order_ref": "301",
+        "lines": [
+          {
+            "cod": "B0068598",
+            "descr": "",
+            "qty": 5,
+            "prezzo": 2,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "726263",
+            "scad": "2031-06-24"
+          },
+          {
+            "cod": "C0068041N1",
+            "descr": "",
+            "qty": 6,
+            "prezzo": 1,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3638E9",
+            "scad": "2031-09-18"
+          },
+          {
+            "cod": "G0058716",
+            "descr": "",
+            "qty": 5,
+            "prezzo": 1,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "126351",
+            "scad": "2031-08-24"
+          },
+          {
+            "cod": "C3090013",
+            "descr": "",
+            "qty": 3,
+            "prezzo": 3,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626344",
+            "scad": "2031-08-20"
+          },
+          {
+            "cod": "G0058717",
+            "descr": "",
+            "qty": 5,
+            "prezzo": 2,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "126405",
+            "scad": "2031-10-02"
+          },
+          {
+            "cod": "C0762601",
+            "descr": "",
+            "qty": 6,
+            "prezzo": 0,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626442",
+            "scad": "2031-10-27"
+          },
+          {
+            "cod": "C3090013",
+            "descr": "",
+            "qty": 1,
+            "prezzo": 3,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626344",
+            "scad": "2031-08-20"
+          }
+        ],
+        "totale": 52.459999999999994
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-17T09:56:49.581Z",
+      "msgId": "1a2833fac422f6be",
+      "file": "5718130887.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718130887",
+        "date": "2026-12-16",
+        "order_ref": "302",
+        "lines": [
+          {
+            "cod": "C0068041N1",
+            "descr": "",
+            "qty": 6,
+            "prezzo": 1,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3638E9",
+            "scad": "2031-09-18"
+          }
+        ],
+        "totale": 7.32
+      },
+      "src": "Gmail"
     }
   ]
 }

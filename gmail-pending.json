@@ -5322,6 +5322,37 @@
         "totale": 7.32
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-18T10:42:37.804Z",
+      "msgId": "1a2889b33e6ea325",
+      "file": "5718131158.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718131158",
+        "date": "2026-12-17",
+        "order_ref": "302",
+        "lines": [
+          {
+            "cod": "EA831R",
+            "descr": "ANOSCOPIO PRATT 190MM",
+            "qty": 2,
+            "prezzo": 344.75,
+            "sconto": "55+15",
+            "iva": 22,
+            "lotto": "",
+            "scad": ""
+          }
+        ],
+        "totale": 841.1899999999999
+      },
+      "src": "Gmail"
     }
   ]
 }

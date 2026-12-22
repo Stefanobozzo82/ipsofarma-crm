@@ -5353,6 +5353,128 @@
         "totale": 841.1899999999999
       },
       "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-22T15:06:47.751Z",
+      "msgId": "1a29e2ff2742f813",
+      "file": "5718131744.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718131744",
+        "date": "2026-12-21",
+        "order_ref": "276",
+        "lines": [
+          {
+            "cod": "B0068598",
+            "descr": "",
+            "qty": 5,
+            "prezzo": 2.29,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "726263",
+            "scad": "2031-06-24"
+          },
+          {
+            "cod": "C2023404",
+            "descr": "",
+            "qty": 4,
+            "prezzo": 2,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3646Z7",
+            "scad": "2031-11-12"
+          },
+          {
+            "cod": "C0762601",
+            "descr": "",
+            "qty": 5,
+            "prezzo": 0.84,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626442",
+            "scad": "2031-10-27"
+          }
+        ],
+        "totale": 28.852999999999998
+      },
+      "src": "Gmail"
+    },
+    {
+      "addedAt": "2026-12-22T15:06:47.753Z",
+      "msgId": "1a29e2fda5159a3d",
+      "file": "5718131743.pdf",
+      "p": {
+        "dir": "acquisto",
+        "ced": {
+          "nome": "B. Braun Milano S.p.A.",
+          "piva": "",
+          "cf": ""
+        },
+        "ces": {},
+        "number": "5718131743",
+        "date": "2026-12-21",
+        "order_ref": "306",
+        "lines": [
+          {
+            "cod": "C0068090N1",
+            "descr": "NOVOSYN VIOLA 2/0 (3) 70CM HR2",
+            "qty": 1,
+            "prezzo": 1.81444,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "3625S2",
+            "scad": "2031-06-20"
+          },
+          {
+            "cod": "C0069267",
+            "descr": "NOVOSYN INCOLORE 2/0 (3) 70CM",
+            "qty": 1,
+            "prezzo": 1.86667,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "726204",
+            "scad": "2031-05-14"
+          },
+          {
+            "cod": "C0068426",
+            "descr": "NOVOSYN VIOLA 0 (3,5) 70CM FR3",
+            "qty": 2,
+            "prezzo": 1.92,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "726266",
+            "scad": "2031-06-27"
+          },
+          {
+            "cod": "C0026017",
+            "descr": "PREMICRON VERDE 0 (3.5) 75CM H",
+            "qty": 1,
+            "prezzo": 1.5125,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626362",
+            "scad": "2031-09-01"
+          },
+          {
+            "cod": "C0762482",
+            "descr": "SILKAM NERO 0 (3,5) 75CM DS30",
+            "qty": 1,
+            "prezzo": 0.81,
+            "sconto": "0",
+            "iva": 22,
+            "lotto": "626351",
+            "scad": "2031-08-24"
+          }
+        ],
+        "totale": 12.009204200000001
+      },
+      "src": "Gmail"
     }
   ]
 }
